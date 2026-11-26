@@ -25,7 +25,6 @@ public class Cooperado implements Serializable {
 	
 	@Id //(Anotação que identifica que é chave primária)
 	@GeneratedValue(strategy = GenerationType.IDENTITY)//(Anotação que faz com que esse campo seja auto increment)
-	@NotNull//(Anotação que faz com que esse campo não seja nulo)
 	@Column(name="coop_matricula",unique = true)//)(Anotação que indica o nome do campo na tabela no banco de dados)
 	private Integer coopmatricula;//(Indica o nome do campo na tabela no banco de dados)
 	
