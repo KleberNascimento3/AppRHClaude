@@ -39,7 +39,7 @@
             </div>
             <div class="row g-3">
               <div class="col-12 col-lg-8"><label class="form-label" for="coopnome">Nome completo</label><input type="text" class="form-control form-control-lg" id="coopnome" name="coopnome" placeholder="Ex: Joao da Silva Souza" required></div>
-              <div class="col-12 col-lg-4"><label class="form-label" for="coopnomeguerra">Apelido</label><input type="text" class="form-control form-control-lg" id="coopnomeguerra" name="coopnomeguerra" placeholder="Ex: Joao Silva" required></div>
+              <div class="col-12 col-lg-4"><label class="form-label" for="coopnomeguerra">Apelido</label><input type="text" class="form-control form-control-lg" id="coopnomeguerra" name="coopnomeguerra" placeholder="Ex: Joao Silva" maxlength="20" aria-describedby="apelidoAjuda" required><small id="apelidoAjuda" class="form-text text-muted">O apelido pode ter ate 20 caracteres, incluindo espacos.</small></div>
             </div>
             <div class="d-flex justify-content-end mt-4"><button class="btn btn-primary" type="button" onclick="document.getElementById('dados-pessoais-tab').click()">Proximo <i class="bi bi-arrow-right"></i></button></div>
           </div>
